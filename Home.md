@@ -13,6 +13,7 @@ and isolated scanner jobs.
 - [Understand the architecture](Architecture)
 - [Review reports and evidence](Reports-and-Evidence)
 - [Operate CI/CD and deployments](Operations-and-CI-CD)
+- [Understand secret management and rotation](Secret-Management-and-Rotation)
 - [See the roadmap](Roadmap)
 
 ## What the service provides

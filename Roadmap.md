@@ -9,6 +9,7 @@ The roadmap is future work, not a promise that a feature is currently available.
 3. Expand scanner coverage through isolated, contract-tested adapters.
 4. Improve compliance and remediation-SLA views.
 5. Consider DAST, API, and mobile analysis only after authorization, isolation, and quota acceptance.
+6. Add governed secret-rotation scheduling and canonical-store enforcement under [#202](https://github.com/combustrrr/code-analysis-dashboard/issues/202).
 
 ## Guiding constraints
 

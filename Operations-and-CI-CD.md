@@ -35,6 +35,12 @@ readiness.
 - Secrets and detected secret values must never appear in public reports or logs.
 - Rollbacks use reviewed reverts and the same scoped deployment workflow.
 
+The central secret manifest governs metadata and placement; it is not a vault. GitHub
+and Cloudflare retain their assigned values. The safe `WORKER_API_TOKEN` transition is
+operator-triggered and is not currently run by a schedule. See
+[Secret management and rotation](Secret-Management-and-Rotation) for the deployed
+boundary and tracked follow-up.
+
 See the authoritative
 [CI/CD runbook](https://github.com/combustrrr/code-analysis-dashboard/blob/main/docs/operations/CI-CD.md)
 and

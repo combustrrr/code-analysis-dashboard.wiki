@@ -5,6 +5,7 @@
 - [Architecture](Architecture)
 - [Reports and evidence](Reports-and-Evidence)
 - [Operations and CI/CD](Operations-and-CI-CD)
+- [Secret management and rotation](Secret-Management-and-Rotation)
 - [Roadmap](Roadmap)
 
 ---
